@@ -1,0 +1,6 @@
+user,name,email,address,role
+1,John Doe,john@example.com,123 Main St,admin
+2,Jane Smith,jane@example.com,456 Oak Ave,user
+3,Bob Johnson,bob@example.com,789 Pine Rd,user
+4,Alice Williams,alice@example.com,321 Elm St,admin
+5,Charlie Brown,charlie@example.com,654 Maple Dr,user
